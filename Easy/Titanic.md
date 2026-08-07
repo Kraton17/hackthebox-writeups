@@ -4,6 +4,8 @@
 **OS:** Linux  
 **IP:** 10.129.x.x 
 
+**Also available as:** a [client-report version](../reports/Titanic-Report.md) of this same box, written the way I'd present findings to a non-technical stakeholder (severity, impact, remediation) instead of a step-by-step walkthrough.
+
 ---
 
 ## Table of Contents

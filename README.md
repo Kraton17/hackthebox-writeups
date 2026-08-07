@@ -2,6 +2,8 @@
 
 This repository contains my walkthroughs of retired HackTheBox machines.
 
+This is a working selection, not the complete list of machines I've solved. Full profile and stats: [Hack The Box](https://app.hackthebox.com/public/users/1308428).
+
 ## 🎯 Objective
 
 - Strengthen penetration testing methodology

@@ -339,7 +339,7 @@ flag prints on screen as "No such file or directory" error
 **Output:**
 ```
 WARNING: No more files
-ae9772704df1dd0756c0168050f22eb7
+[flag redacted]
 ```
 
 That warning IS the root flag.

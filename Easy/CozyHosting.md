@@ -1,6 +1,6 @@
 # CozyHosting — HackTheBox Machine Writeup
 
-## 📌 Overview
+## Overview
 
 - Platform: HackTheBox
 - Target: CozyHosting Machine
@@ -10,7 +10,7 @@
 
 ---
 
-## 🔍 Enumeration
+## Enumeration
 
 ### Nmap Scan
 
@@ -23,7 +23,7 @@ With only web and SSH exposed, the HTTP service became the primary attack surfac
 
 ---
 
-## 🌐 Web Enumeration
+## Web Enumeration
 
 ### Virtual Host Discovery
 
@@ -49,7 +49,7 @@ Accessing this endpoint displayed a Whitelabel Error Page, which is a strong ind
 
 ---
 
-## 🧪 Spring Boot Actuator Enumeration
+## Spring Boot Actuator Enumeration
 
 Further enumeration identified exposed Actuator endpoints:
 
@@ -74,7 +74,7 @@ By replacing the existing `JSESSIONID` cookie with the leaked session ID, admini
 
 ---
 
-## ⚔️ Initial Foothold — Command Injection
+## Initial Foothold — Command Injection
 
 An endpoint `/executessh` allowed execution of SSH commands.
 
@@ -135,7 +135,7 @@ A reverse shell was successfully obtained.
 
 ---
 
-## 🔎 Post-Exploitation Enumeration
+## Post-Exploitation Enumeration
 
 ### Searching for Credentials
 
@@ -167,7 +167,7 @@ Access to the system was obtained.
 
 ---
 
-## 🚀 Privilege Escalation
+## Privilege Escalation
 
 ### Sudo Enumeration
 
@@ -193,7 +193,7 @@ This resulted in a root shell.
 
 ---
 
-## 🎯 Lessons Learned
+## Lessons Learned
 
 - Exposed Spring Boot Actuator endpoints can leak sensitive session data
 - Session hijacking can bypass authentication entirely
@@ -203,7 +203,7 @@ This resulted in a root shell.
 
 ---
 
-## 🧠 Tools Used
+## Tools Used
 
 - Nmap
 - Gobuster

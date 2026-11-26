@@ -1,6 +1,6 @@
 # Granny — HackTheBox Machine Writeup
 
-## 📌 Overview
+## Overview
 - Platform: HackTheBox
 - Target: Granny
 - OS: Windows
@@ -8,7 +8,7 @@
 
 ---
 
-## 🔍 Enumeration
+## Enumeration
 
 ### Initial Port Scan
 
@@ -41,7 +41,7 @@ The presence of `PUT`, `MOVE`, and `COPY` methods confirmed WebDAV was enabled.
 
 ---
 
-## 🌐 Web Enumeration
+## Web Enumeration
 
 ### Initial Website Inspection
 
@@ -65,7 +65,7 @@ Results showed direct ASPX upload was blocked but txt and other extensions were 
 
 ---
 
-## ⚔️ Exploitation — WebDAV File Upload
+## Exploitation — WebDAV File Upload
 
 ### Understanding the Attack
 
@@ -126,7 +126,7 @@ Shell landed as `nt authority\network service`.
 
 ---
 
-## 🔎 Post-Exploitation Enumeration
+## Post-Exploitation Enumeration
 
 ### Token Privilege Check
 
@@ -155,7 +155,7 @@ Key findings:
 
 ---
 
-## 🚀 Privilege Escalation
+## Privilege Escalation
 
 ### Why SeImpersonatePrivilege Matters
 
@@ -214,7 +214,7 @@ Shell landed as `nt authority\system`.
 
 ---
 
-## 🎯 Flags
+## Flags
 
 Note: Windows Server 2003 uses `Documents and Settings` instead of `Users` for the profile path. This changed to `Users` from Vista onwards.
 
@@ -225,7 +225,7 @@ type "C:\Documents and Settings\Administrator\Desktop\root.txt"
 
 ---
 
-## 🧠 Lessons Learned
+## Lessons Learned
 
 | Finding | Impact | Mitigation |
 |---------|--------|------------|
@@ -236,7 +236,7 @@ type "C:\Documents and Settings\Administrator\Desktop\root.txt"
 
 ---
 
-## 🔑 Key Concepts
+## Key Concepts
 
 **WebDAV PUT/MOVE bypass:** Direct ASPX uploads are blocked but MOVE renames are not extension-checked. Upload as txt, rename to aspx. Always use `--data-binary` not `-d` when uploading files with curl to preserve exact byte content.
 
@@ -248,7 +248,7 @@ type "C:\Documents and Settings\Administrator\Desktop\root.txt"
 
 ---
 
-## 🛠️ Tools Used
+## Tools Used
 
 - `nmap` — port scan and WebDAV discovery
 - `curl` — HTTP method testing and WebDAV file upload

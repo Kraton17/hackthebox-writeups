@@ -89,7 +89,6 @@ A virtual host not linked from the public site, and not obviously discoverable w
 ### Finding 3: Weak Password on an SSH-Enabled Account
 
 **Severity:** Medium
-<!-- NISHAD: score this finding yourself with the FIRST CVSS v3.1 calculator, record the vector here and in the summary table, and confirm whether Medium still stands. Do not leave a number you cannot defend in an interview. -->
 **CVSS v3.1:** Not yet scored
 **CWE:** CWE-521
 **Location:** Gitea user database (`gitea.db`)
